@@ -1,0 +1,6 @@
+{
+  "name": "Truck Dispatch Workflow",
+  "description": "A transport operations workflow demo for a US trucking dispatch company showing live updates, ETA changes, and POD uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
